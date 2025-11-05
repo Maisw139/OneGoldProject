@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="21" passed="12" failed="9" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T08:13:31 CST" name="Suite" finished-at="2025-11-05T08:36:55 CST" duration-ms="1403843">
+    <groups>
+      <group name="Master">
+        <method signature="TC_002_OG_LoginLogoutTest.test_Login()[pri:0, instance:testCases.TC_002_OG_LoginLogoutTest@752325ad]" name="test_Login" class="testCases.TC_002_OG_LoginLogoutTest"/>
+        <method signature="TC_003_OG_BrokenLinksTest.test_BrokenLinks()[pri:0, instance:testCases.TC_003_OG_BrokenLinksTest@1ff4931d]" name="test_BrokenLinks" class="testCases.TC_003_OG_BrokenLinksTest"/>
+        <method signature="TC_004_OG_ForgotPasswordTest.test_ForgotPassword()[pri:0, instance:testCases.TC_004_OG_ForgotPasswordTest@65e98b1c]" name="test_ForgotPassword" class="testCases.TC_004_OG_ForgotPasswordTest"/>
+        <method signature="TC_006_OG_BuyWithCashBalance.test_buyWithCashBalance()[pri:0, instance:testCases.TC_006_OG_BuyWithCashBalance@6ad82709]" name="test_buyWithCashBalance" class="testCases.TC_006_OG_BuyWithCashBalance"/>
+        <method signature="TC_007_OG_BuyWithCreditCard.test_buyWithCreditCard()[pri:0, instance:testCases.TC_007_OG_BuyWithCreditCard@510f3d34]" name="test_buyWithCreditCard" class="testCases.TC_007_OG_BuyWithCreditCard"/>
+        <method signature="TC_008_OG_BuyWithNewCreditCard.test_buyWithNewCreditCard()[pri:0, instance:testCases.TC_008_OG_BuyWithNewCreditCard@7817fd62]" name="test_buyWithNewCreditCard" class="testCases.TC_008_OG_BuyWithNewCreditCard"/>
+        <method signature="TC_009_OG_BuyWithBankAccount.test_buyWithBankAccount()[pri:0, instance:testCases.TC_009_OG_BuyWithBankAccount@8297b3a]" name="test_buyWithBankAccount" class="testCases.TC_009_OG_BuyWithBankAccount"/>
+        <method signature="TC_010_OG_BuyWithBankWire.test_buyWithBankWire()[pri:0, instance:testCases.TC_010_OG_BuyWithBankWire@2362f559]" name="test_buyWithBankWire" class="testCases.TC_010_OG_BuyWithBankWire"/>
+        <method signature="TC_011_OG_BuyWithPersonalCheck.test_buyWithPersonalCheck()[pri:0, instance:testCases.TC_011_OG_BuyWithPersonalCheck@b2c9a9c]" name="test_buyWithPersonalCheck" class="testCases.TC_011_OG_BuyWithPersonalCheck"/>
+        <method signature="TC_012_OG_SellWithCashBalance.test_sellWithCashBalance()[pri:0, instance:testCases.TC_012_OG_SellWithCashBalance@4c178a76]" name="test_sellWithCashBalance" class="testCases.TC_012_OG_SellWithCashBalance"/>
+        <method signature="TC_013_OG_FundWithBankWire.test_fundWithBankWire()[pri:0, instance:testCases.TC_013_OG_FundWithBankWire@fa4c865]" name="test_fundWithBankWire" class="testCases.TC_013_OG_FundWithBankWire"/>
+        <method signature="TC_014_OG_FundWithCreditCard.test_fundWithCreditCard()[pri:0, instance:testCases.TC_014_OG_FundWithCreditCard@3bd82cf5]" name="test_fundWithCreditCard" class="testCases.TC_014_OG_FundWithCreditCard"/>
+        <method signature="TC_015_OG_FundWithNewCreditCard.test_fundWithNewCreditCard()[pri:0, instance:testCases.TC_015_OG_FundWithNewCreditCard@544fa968]" name="test_fundWithNewCreditCard" class="testCases.TC_015_OG_FundWithNewCreditCard"/>
+        <method signature="TC_016_OG_FundWithBankAccount.test_fundWithBankAccount()[pri:0, instance:testCases.TC_016_OG_FundWithBankAccount@247bddad]" name="test_fundWithBankAccount" class="testCases.TC_016_OG_FundWithBankAccount"/>
+        <method signature="TC_017_OG_WithdrawWithBankWire.test_WithdrawWithBankWire()[pri:0, instance:testCases.TC_017_OG_WithdrawWithBankWire@d35dea7]" name="test_WithdrawWithBankWire" class="testCases.TC_017_OG_WithdrawWithBankWire"/>
+        <method signature="TC_018_OG_WithdrawWithBankAccount.test_WithdrawWithBankAccount()[pri:0, instance:testCases.TC_018_OG_WithdrawWithBankAccount@7770f470]" name="test_WithdrawWithBankAccount" class="testCases.TC_018_OG_WithdrawWithBankAccount"/>
+        <method signature="TC_019_OG_WithdrawWithPersonalCheck.test_WithdrawWithPersonalCheck()[pri:0, instance:testCases.TC_019_OG_WithdrawWithPersonalCheck@5e5d171f]" name="test_WithdrawWithPersonalCheck" class="testCases.TC_019_OG_WithdrawWithPersonalCheck"/>
+        <method signature="TC_020_OG_RedeemWithCashBalance.test_RedeemWithCashBalance()[pri:0, instance:testCases.TC_020_OG_RedeemWithCashBalance@24313fcc]" name="test_RedeemWithCashBalance" class="testCases.TC_020_OG_RedeemWithCashBalance"/>
+        <method signature="TC_021_OG_MyAccountProfileTest.test_MyAccountProfile()[pri:0, instance:testCases.TC_021_OG_MyAccountProfileTest@7d20d0b]" name="test_MyAccountProfile" class="testCases.TC_021_OG_MyAccountProfileTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_002_OG_LoginLogoutTest.test_Login()[pri:0, instance:testCases.TC_002_OG_LoginLogoutTest@752325ad]" name="test_Login" class="testCases.TC_002_OG_LoginLogoutTest"/>
+        <method signature="TC_003_OG_BrokenLinksTest.test_BrokenLinks()[pri:0, instance:testCases.TC_003_OG_BrokenLinksTest@1ff4931d]" name="test_BrokenLinks" class="testCases.TC_003_OG_BrokenLinksTest"/>
+        <method signature="TC_004_OG_ForgotPasswordTest.test_ForgotPassword()[pri:0, instance:testCases.TC_004_OG_ForgotPasswordTest@65e98b1c]" name="test_ForgotPassword" class="testCases.TC_004_OG_ForgotPasswordTest"/>
+        <method signature="TC_006_OG_BuyWithCashBalance.test_buyWithCashBalance()[pri:0, instance:testCases.TC_006_OG_BuyWithCashBalance@6ad82709]" name="test_buyWithCashBalance" class="testCases.TC_006_OG_BuyWithCashBalance"/>
+        <method signature="TC_007_OG_BuyWithCreditCard.test_buyWithCreditCard()[pri:0, instance:testCases.TC_007_OG_BuyWithCreditCard@510f3d34]" name="test_buyWithCreditCard" class="testCases.TC_007_OG_BuyWithCreditCard"/>
+        <method signature="TC_008_OG_BuyWithNewCreditCard.test_buyWithNewCreditCard()[pri:0, instance:testCases.TC_008_OG_BuyWithNewCreditCard@7817fd62]" name="test_buyWithNewCreditCard" class="testCases.TC_008_OG_BuyWithNewCreditCard"/>
+        <method signature="TC_009_OG_BuyWithBankAccount.test_buyWithBankAccount()[pri:0, instance:testCases.TC_009_OG_BuyWithBankAccount@8297b3a]" name="test_buyWithBankAccount" class="testCases.TC_009_OG_BuyWithBankAccount"/>
+        <method signature="TC_010_OG_BuyWithBankWire.test_buyWithBankWire()[pri:0, instance:testCases.TC_010_OG_BuyWithBankWire@2362f559]" name="test_buyWithBankWire" class="testCases.TC_010_OG_BuyWithBankWire"/>
+        <method signature="TC_011_OG_BuyWithPersonalCheck.test_buyWithPersonalCheck()[pri:0, instance:testCases.TC_011_OG_BuyWithPersonalCheck@b2c9a9c]" name="test_buyWithPersonalCheck" class="testCases.TC_011_OG_BuyWithPersonalCheck"/>
+        <method signature="TC_012_OG_SellWithCashBalance.test_sellWithCashBalance()[pri:0, instance:testCases.TC_012_OG_SellWithCashBalance@4c178a76]" name="test_sellWithCashBalance" class="testCases.TC_012_OG_SellWithCashBalance"/>
+        <method signature="TC_013_OG_FundWithBankWire.test_fundWithBankWire()[pri:0, instance:testCases.TC_013_OG_FundWithBankWire@fa4c865]" name="test_fundWithBankWire" class="testCases.TC_013_OG_FundWithBankWire"/>
+        <method signature="TC_014_OG_FundWithCreditCard.test_fundWithCreditCard()[pri:0, instance:testCases.TC_014_OG_FundWithCreditCard@3bd82cf5]" name="test_fundWithCreditCard" class="testCases.TC_014_OG_FundWithCreditCard"/>
+        <method signature="TC_015_OG_FundWithNewCreditCard.test_fundWithNewCreditCard()[pri:0, instance:testCases.TC_015_OG_FundWithNewCreditCard@544fa968]" name="test_fundWithNewCreditCard" class="testCases.TC_015_OG_FundWithNewCreditCard"/>
+        <method signature="TC_016_OG_FundWithBankAccount.test_fundWithBankAccount()[pri:0, instance:testCases.TC_016_OG_FundWithBankAccount@247bddad]" name="test_fundWithBankAccount" class="testCases.TC_016_OG_FundWithBankAccount"/>
+        <method signature="TC_017_OG_WithdrawWithBankWire.test_WithdrawWithBankWire()[pri:0, instance:testCases.TC_017_OG_WithdrawWithBankWire@d35dea7]" name="test_WithdrawWithBankWire" class="testCases.TC_017_OG_WithdrawWithBankWire"/>
+        <method signature="TC_018_OG_WithdrawWithBankAccount.test_WithdrawWithBankAccount()[pri:0, instance:testCases.TC_018_OG_WithdrawWithBankAccount@7770f470]" name="test_WithdrawWithBankAccount" class="testCases.TC_018_OG_WithdrawWithBankAccount"/>
+        <method signature="TC_019_OG_WithdrawWithPersonalCheck.test_WithdrawWithPersonalCheck()[pri:0, instance:testCases.TC_019_OG_WithdrawWithPersonalCheck@5e5d171f]" name="test_WithdrawWithPersonalCheck" class="testCases.TC_019_OG_WithdrawWithPersonalCheck"/>
+        <method signature="TC_020_OG_RedeemWithCashBalance.test_RedeemWithCashBalance()[pri:0, instance:testCases.TC_020_OG_RedeemWithCashBalance@24313fcc]" name="test_RedeemWithCashBalance" class="testCases.TC_020_OG_RedeemWithCashBalance"/>
+        <method signature="TC_021_OG_MyAccountProfileTest.test_MyAccountProfile()[pri:0, instance:testCases.TC_021_OG_MyAccountProfileTest@7d20d0b]" name="test_MyAccountProfile" class="testCases.TC_021_OG_MyAccountProfileTest"/>
+      </group> <!-- Sanity -->
+    </groups>
+    <test started-at="2025-11-05T08:13:31 CST" name="Test" finished-at="2025-11-05T08:36:55 CST" duration-ms="1403843">
+      <class name="testCases.TC_007_OG_BuyWithCreditCard">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_007_OG_BuyWithCreditCard@510f3d34]" started-at="2025-11-05T08:19:29 CST" name="setup" finished-at="2025-11-05T08:19:36 CST" duration-ms="7116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithCreditCard()[pri:0, instance:testCases.TC_007_OG_BuyWithCreditCard@510f3d34]" started-at="2025-11-05T08:19:36 CST" name="test_buyWithCreditCard" finished-at="2025-11-05T08:21:20 CST" duration-ms="104101" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_007_OG_BuyWithCreditCard.test_buyWithCreditCard(TC_007_OG_BuyWithCreditCard.java:73)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithCreditCard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_007_OG_BuyWithCreditCard@510f3d34]" started-at="2025-11-05T08:21:21 CST" name="tearDown" finished-at="2025-11-05T08:21:22 CST" duration-ms="1503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_007_OG_BuyWithCreditCard -->
+      <class name="testCases.TC_004_OG_ForgotPasswordTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_004_OG_ForgotPasswordTest@65e98b1c]" started-at="2025-11-05T08:15:03 CST" name="setup" finished-at="2025-11-05T08:15:14 CST" duration-ms="11123" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_ForgotPassword()[pri:0, instance:testCases.TC_004_OG_ForgotPasswordTest@65e98b1c]" started-at="2025-11-05T08:15:14 CST" name="test_ForgotPassword" finished-at="2025-11-05T08:15:21 CST" duration-ms="7187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_ForgotPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_004_OG_ForgotPasswordTest@65e98b1c]" started-at="2025-11-05T08:15:21 CST" name="tearDown" finished-at="2025-11-05T08:15:23 CST" duration-ms="1162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_004_OG_ForgotPasswordTest -->
+      <class name="testCases.TC_012_OG_SellWithCashBalance">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_012_OG_SellWithCashBalance@4c178a76]" started-at="2025-11-05T08:28:03 CST" name="setup" finished-at="2025-11-05T08:28:10 CST" duration-ms="7278" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_sellWithCashBalance()[pri:0, instance:testCases.TC_012_OG_SellWithCashBalance@4c178a76]" started-at="2025-11-05T08:28:10 CST" name="test_sellWithCashBalance" finished-at="2025-11-05T08:28:24 CST" duration-ms="13894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_sellWithCashBalance -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_012_OG_SellWithCashBalance@4c178a76]" started-at="2025-11-05T08:28:24 CST" name="tearDown" finished-at="2025-11-05T08:28:25 CST" duration-ms="1178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_012_OG_SellWithCashBalance -->
+      <class name="testCases.TC_005_OG_ValidInvalidLoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_005_OG_ValidInvalidLoginTest@61322f9d]" started-at="2025-11-05T08:15:23 CST" name="setup" finished-at="2025-11-05T08:15:33 CST" duration-ms="10566" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_OG_ValidInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_005_OG_ValidInvalidLoginTest@61322f9d]" started-at="2025-11-05T08:15:46 CST" name="test_OG_ValidInvalidLogin" data-provider="LoginData" finished-at="2025-11-05T08:17:20 CST" duration-ms="94227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[monisha.mondal@apmex.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345678]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_OG_ValidInvalidLogin -->
+        <test-method signature="test_OG_ValidInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_005_OG_ValidInvalidLoginTest@61322f9d]" started-at="2025-11-05T08:17:20 CST" name="test_OG_ValidInvalidLogin" data-provider="LoginData" finished-at="2025-11-05T08:18:50 CST" duration-ms="90023" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[monisha.mondal@apmex.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_005_OG_ValidInvalidLoginTest.test_OG_ValidInvalidLogin(TC_005_OG_ValidInvalidLoginTest.java:62)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_OG_ValidInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_005_OG_ValidInvalidLoginTest@61322f9d]" started-at="2025-11-05T08:18:50 CST" name="tearDown" finished-at="2025-11-05T08:18:51 CST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_005_OG_ValidInvalidLoginTest -->
+      <class name="testCases.TC_006_OG_BuyWithCashBalance">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_006_OG_BuyWithCashBalance@6ad82709]" started-at="2025-11-05T08:18:51 CST" name="setup" finished-at="2025-11-05T08:18:59 CST" duration-ms="7661" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithCashBalance()[pri:0, instance:testCases.TC_006_OG_BuyWithCashBalance@6ad82709]" started-at="2025-11-05T08:18:59 CST" name="test_buyWithCashBalance" finished-at="2025-11-05T08:19:28 CST" duration-ms="28622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithCashBalance -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_006_OG_BuyWithCashBalance@6ad82709]" started-at="2025-11-05T08:19:28 CST" name="tearDown" finished-at="2025-11-05T08:19:29 CST" duration-ms="1312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_006_OG_BuyWithCashBalance -->
+      <class name="testCases.TC_015_OG_FundWithNewCreditCard">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_015_OG_FundWithNewCreditCard@544fa968]" started-at="2025-11-05T08:30:43 CST" name="setup" finished-at="2025-11-05T08:30:52 CST" duration-ms="9173" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_fundWithNewCreditCard()[pri:0, instance:testCases.TC_015_OG_FundWithNewCreditCard@544fa968]" started-at="2025-11-05T08:30:52 CST" name="test_fundWithNewCreditCard" finished-at="2025-11-05T08:31:21 CST" duration-ms="28937" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_015_OG_FundWithNewCreditCard.test_fundWithNewCreditCard(TC_015_OG_FundWithNewCreditCard.java:129)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_fundWithNewCreditCard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_015_OG_FundWithNewCreditCard@544fa968]" started-at="2025-11-05T08:31:22 CST" name="tearDown" finished-at="2025-11-05T08:31:24 CST" duration-ms="2314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_015_OG_FundWithNewCreditCard -->
+      <class name="testCases.TC_011_OG_BuyWithPersonalCheck">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_011_OG_BuyWithPersonalCheck@b2c9a9c]" started-at="2025-11-05T08:26:03 CST" name="setup" finished-at="2025-11-05T08:26:13 CST" duration-ms="10775" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithPersonalCheck()[pri:0, instance:testCases.TC_011_OG_BuyWithPersonalCheck@b2c9a9c]" started-at="2025-11-05T08:26:13 CST" name="test_buyWithPersonalCheck" finished-at="2025-11-05T08:28:01 CST" duration-ms="107875" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_011_OG_BuyWithPersonalCheck.test_buyWithPersonalCheck(TC_011_OG_BuyWithPersonalCheck.java:74)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithPersonalCheck -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_011_OG_BuyWithPersonalCheck@b2c9a9c]" started-at="2025-11-05T08:28:02 CST" name="tearDown" finished-at="2025-11-05T08:28:03 CST" duration-ms="1112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_011_OG_BuyWithPersonalCheck -->
+      <class name="testCases.TC_021_OG_MyAccountProfileTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_021_OG_MyAccountProfileTest@7d20d0b]" started-at="2025-11-05T08:36:05 CST" name="setup" finished-at="2025-11-05T08:36:16 CST" duration-ms="11845" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_MyAccountProfile()[pri:0, instance:testCases.TC_021_OG_MyAccountProfileTest@7d20d0b]" started-at="2025-11-05T08:36:16 CST" name="test_MyAccountProfile" finished-at="2025-11-05T08:36:51 CST" duration-ms="34434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_MyAccountProfile -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_021_OG_MyAccountProfileTest@7d20d0b]" started-at="2025-11-05T08:36:51 CST" name="tearDown" finished-at="2025-11-05T08:36:55 CST" duration-ms="3606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_021_OG_MyAccountProfileTest -->
+      <class name="testCases.TC_002_OG_LoginLogoutTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_002_OG_LoginLogoutTest@752325ad]" started-at="2025-11-05T08:13:32 CST" name="setup" finished-at="2025-11-05T08:13:46 CST" duration-ms="14029" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_Login()[pri:0, instance:testCases.TC_002_OG_LoginLogoutTest@752325ad]" started-at="2025-11-05T08:13:46 CST" name="test_Login" finished-at="2025-11-05T08:13:59 CST" duration-ms="13233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_OG_LoginLogoutTest@752325ad]" started-at="2025-11-05T08:13:59 CST" name="tearDown" finished-at="2025-11-05T08:14:01 CST" duration-ms="2095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_OG_LoginLogoutTest -->
+      <class name="testCases.TC_008_OG_BuyWithNewCreditCard">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_008_OG_BuyWithNewCreditCard@7817fd62]" started-at="2025-11-05T08:21:22 CST" name="setup" finished-at="2025-11-05T08:21:33 CST" duration-ms="10951" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithNewCreditCard()[pri:0, instance:testCases.TC_008_OG_BuyWithNewCreditCard@7817fd62]" started-at="2025-11-05T08:21:33 CST" name="test_buyWithNewCreditCard" finished-at="2025-11-05T08:23:14 CST" duration-ms="100711" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_008_OG_BuyWithNewCreditCard.test_buyWithNewCreditCard(TC_008_OG_BuyWithNewCreditCard.java:138)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithNewCreditCard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_008_OG_BuyWithNewCreditCard@7817fd62]" started-at="2025-11-05T08:23:15 CST" name="tearDown" finished-at="2025-11-05T08:23:17 CST" duration-ms="1919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_008_OG_BuyWithNewCreditCard -->
+      <class name="testCases.TC_020_OG_RedeemWithCashBalance">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_020_OG_RedeemWithCashBalance@24313fcc]" started-at="2025-11-05T08:35:04 CST" name="setup" finished-at="2025-11-05T08:35:14 CST" duration-ms="10418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_RedeemWithCashBalance()[pri:0, instance:testCases.TC_020_OG_RedeemWithCashBalance@24313fcc]" started-at="2025-11-05T08:35:14 CST" name="test_RedeemWithCashBalance" finished-at="2025-11-05T08:36:02 CST" duration-ms="47493" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_020_OG_RedeemWithCashBalance.test_RedeemWithCashBalance(TC_020_OG_RedeemWithCashBalance.java:86)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_RedeemWithCashBalance -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_020_OG_RedeemWithCashBalance@24313fcc]" started-at="2025-11-05T08:36:03 CST" name="tearDown" finished-at="2025-11-05T08:36:05 CST" duration-ms="1870" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_020_OG_RedeemWithCashBalance -->
+      <class name="testCases.TC_018_OG_WithdrawWithBankAccount">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_018_OG_WithdrawWithBankAccount@7770f470]" started-at="2025-11-05T08:32:42 CST" name="setup" finished-at="2025-11-05T08:32:53 CST" duration-ms="11649" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_WithdrawWithBankAccount()[pri:0, instance:testCases.TC_018_OG_WithdrawWithBankAccount@7770f470]" started-at="2025-11-05T08:32:53 CST" name="test_WithdrawWithBankAccount" finished-at="2025-11-05T08:34:40 CST" duration-ms="106471" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_018_OG_WithdrawWithBankAccount.test_WithdrawWithBankAccount(TC_018_OG_WithdrawWithBankAccount.java:60)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_WithdrawWithBankAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_018_OG_WithdrawWithBankAccount@7770f470]" started-at="2025-11-05T08:34:40 CST" name="tearDown" finished-at="2025-11-05T08:34:41 CST" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_018_OG_WithdrawWithBankAccount -->
+      <class name="testCases.TC_014_OG_FundWithCreditCard">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_014_OG_FundWithCreditCard@3bd82cf5]" started-at="2025-11-05T08:30:21 CST" name="setup" finished-at="2025-11-05T08:30:29 CST" duration-ms="7452" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_fundWithCreditCard()[pri:0, instance:testCases.TC_014_OG_FundWithCreditCard@3bd82cf5]" started-at="2025-11-05T08:30:29 CST" name="test_fundWithCreditCard" finished-at="2025-11-05T08:30:41 CST" duration-ms="12554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_fundWithCreditCard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_014_OG_FundWithCreditCard@3bd82cf5]" started-at="2025-11-05T08:30:41 CST" name="tearDown" finished-at="2025-11-05T08:30:43 CST" duration-ms="1316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_014_OG_FundWithCreditCard -->
+      <class name="testCases.TC_013_OG_FundWithBankWire">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_013_OG_FundWithBankWire@fa4c865]" started-at="2025-11-05T08:28:25 CST" name="setup" finished-at="2025-11-05T08:28:32 CST" duration-ms="6888" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_fundWithBankWire()[pri:0, instance:testCases.TC_013_OG_FundWithBankWire@fa4c865]" started-at="2025-11-05T08:28:32 CST" name="test_fundWithBankWire" finished-at="2025-11-05T08:30:20 CST" duration-ms="107611" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_013_OG_FundWithBankWire.test_fundWithBankWire(TC_013_OG_FundWithBankWire.java:62)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_fundWithBankWire -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_013_OG_FundWithBankWire@fa4c865]" started-at="2025-11-05T08:30:20 CST" name="tearDown" finished-at="2025-11-05T08:30:21 CST" duration-ms="1095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_013_OG_FundWithBankWire -->
+      <class name="testCases.TC_016_OG_FundWithBankAccount">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_016_OG_FundWithBankAccount@247bddad]" started-at="2025-11-05T08:31:24 CST" name="setup" finished-at="2025-11-05T08:31:37 CST" duration-ms="12714" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_fundWithBankAccount()[pri:0, instance:testCases.TC_016_OG_FundWithBankAccount@247bddad]" started-at="2025-11-05T08:31:37 CST" name="test_fundWithBankAccount" finished-at="2025-11-05T08:32:01 CST" duration-ms="24562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_fundWithBankAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_016_OG_FundWithBankAccount@247bddad]" started-at="2025-11-05T08:32:01 CST" name="tearDown" finished-at="2025-11-05T08:32:05 CST" duration-ms="3423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_016_OG_FundWithBankAccount -->
+      <class name="testCases.TC_019_OG_WithdrawWithPersonalCheck">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_019_OG_WithdrawWithPersonalCheck@5e5d171f]" started-at="2025-11-05T08:34:41 CST" name="setup" finished-at="2025-11-05T08:34:48 CST" duration-ms="7264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_WithdrawWithPersonalCheck()[pri:0, instance:testCases.TC_019_OG_WithdrawWithPersonalCheck@5e5d171f]" started-at="2025-11-05T08:34:48 CST" name="test_WithdrawWithPersonalCheck" finished-at="2025-11-05T08:35:01 CST" duration-ms="13012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_WithdrawWithPersonalCheck -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_019_OG_WithdrawWithPersonalCheck@5e5d171f]" started-at="2025-11-05T08:35:02 CST" name="tearDown" finished-at="2025-11-05T08:35:04 CST" duration-ms="2376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_019_OG_WithdrawWithPersonalCheck -->
+      <class name="testCases.TC_009_OG_BuyWithBankAccount">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_009_OG_BuyWithBankAccount@8297b3a]" started-at="2025-11-05T08:23:17 CST" name="setup" finished-at="2025-11-05T08:23:27 CST" duration-ms="10928" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithBankAccount()[pri:0, instance:testCases.TC_009_OG_BuyWithBankAccount@8297b3a]" started-at="2025-11-05T08:23:27 CST" name="test_buyWithBankAccount" finished-at="2025-11-05T08:23:58 CST" duration-ms="30178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithBankAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_009_OG_BuyWithBankAccount@8297b3a]" started-at="2025-11-05T08:23:58 CST" name="tearDown" finished-at="2025-11-05T08:24:00 CST" duration-ms="2605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_009_OG_BuyWithBankAccount -->
+      <class name="testCases.TC_003_OG_BrokenLinksTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_003_OG_BrokenLinksTest@1ff4931d]" started-at="2025-11-05T08:14:01 CST" name="setup" finished-at="2025-11-05T08:14:13 CST" duration-ms="11585" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_BrokenLinks()[pri:0, instance:testCases.TC_003_OG_BrokenLinksTest@1ff4931d]" started-at="2025-11-05T08:14:13 CST" name="test_BrokenLinks" finished-at="2025-11-05T08:15:02 CST" duration-ms="48961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_BrokenLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_OG_BrokenLinksTest@1ff4931d]" started-at="2025-11-05T08:15:02 CST" name="tearDown" finished-at="2025-11-05T08:15:03 CST" duration-ms="1311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_OG_BrokenLinksTest -->
+      <class name="testCases.TC_010_OG_BuyWithBankWire">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_010_OG_BuyWithBankWire@2362f559]" started-at="2025-11-05T08:24:00 CST" name="setup" finished-at="2025-11-05T08:24:11 CST" duration-ms="10370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_buyWithBankWire()[pri:0, instance:testCases.TC_010_OG_BuyWithBankWire@2362f559]" started-at="2025-11-05T08:24:11 CST" name="test_buyWithBankWire" finished-at="2025-11-05T08:26:00 CST" duration-ms="109763" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at testCases.TC_010_OG_BuyWithBankWire.test_buyWithBankWire(TC_010_OG_BuyWithBankWire.java:73)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_buyWithBankWire -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_010_OG_BuyWithBankWire@2362f559]" started-at="2025-11-05T08:26:01 CST" name="tearDown" finished-at="2025-11-05T08:26:03 CST" duration-ms="1685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_010_OG_BuyWithBankWire -->
+      <class name="testCases.TC_017_OG_WithdrawWithBankWire">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_017_OG_WithdrawWithBankWire@d35dea7]" started-at="2025-11-05T08:32:05 CST" name="setup" finished-at="2025-11-05T08:32:17 CST" duration-ms="11861" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_WithdrawWithBankWire()[pri:0, instance:testCases.TC_017_OG_WithdrawWithBankWire@d35dea7]" started-at="2025-11-05T08:32:17 CST" name="test_WithdrawWithBankWire" finished-at="2025-11-05T08:32:39 CST" duration-ms="22052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_WithdrawWithBankWire -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_017_OG_WithdrawWithBankWire@d35dea7]" started-at="2025-11-05T08:32:39 CST" name="tearDown" finished-at="2025-11-05T08:32:42 CST" duration-ms="2701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_017_OG_WithdrawWithBankWire -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

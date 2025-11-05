@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.TC_020_OG_RedeemWithCashBalance">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_RedeemWithCashBalance"/>
+        </methods>
+      </class> <!-- testCases.TC_020_OG_RedeemWithCashBalance -->
+      <class name="testCases.TC_011_OG_BuyWithPersonalCheck">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_buyWithPersonalCheck"/>
+        </methods>
+      </class> <!-- testCases.TC_011_OG_BuyWithPersonalCheck -->
+      <class name="testCases.TC_010_OG_BuyWithBankWire">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_buyWithBankWire"/>
+        </methods>
+      </class> <!-- testCases.TC_010_OG_BuyWithBankWire -->
+      <class name="testCases.TC_008_OG_BuyWithNewCreditCard">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_buyWithNewCreditCard"/>
+        </methods>
+      </class> <!-- testCases.TC_008_OG_BuyWithNewCreditCard -->
+      <class name="testCases.TC_018_OG_WithdrawWithBankAccount">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_WithdrawWithBankAccount"/>
+        </methods>
+      </class> <!-- testCases.TC_018_OG_WithdrawWithBankAccount -->
+      <class name="testCases.TC_015_OG_FundWithNewCreditCard">
+        <methods>
+          <include name="setup"/>
+          <include name="test_fundWithNewCreditCard"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TC_015_OG_FundWithNewCreditCard -->
+      <class name="testCases.TC_007_OG_BuyWithCreditCard">
+        <methods>
+          <include name="setup"/>
+          <include name="test_buyWithCreditCard"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TC_007_OG_BuyWithCreditCard -->
+      <class name="testCases.TC_013_OG_FundWithBankWire">
+        <methods>
+          <include name="setup"/>
+          <include name="test_fundWithBankWire"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TC_013_OG_FundWithBankWire -->
+      <class name="testCases.TC_005_OG_ValidInvalidLoginTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="test_OG_ValidInvalidLogin" invocation-numbers="1"/>
+        </methods>
+      </class> <!-- testCases.TC_005_OG_ValidInvalidLoginTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
